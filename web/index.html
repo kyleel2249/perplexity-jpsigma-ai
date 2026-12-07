@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Multi-Agent Hub</title><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0d17"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Multi-Agent Hub</h1><button id="cfgBtn">⚙ Settings</button></header>
+<main>
+<aside id="agents"></aside>
+<section>
+  <div id="chat"></div>
+  <div class="bar">
+    <label><input type="checkbox" id="synth" checked> Orchestrator synthesis</label>
+    <select id="judge"></select>
+  </div>
+  <form id="form"><input id="input" placeholder="Ask your agents…" autocomplete="off"><button>Send</button></form>
+</section></main>
+<dialog id="cfg"><h3>Settings</h3>
+<label>Worker URL<input id="apiUrl" placeholder="https://agent-hub-api.YOU.workers.dev"></label>
+<label>App token<input id="token" type="password"></label>
+<button id="saveCfg">Save</button></dialog>
+<script src="app.js"></script></body></html>

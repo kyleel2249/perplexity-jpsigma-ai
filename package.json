@@ -2,5 +2,5 @@
   "name": "multi-agent-hub",
   "private": true,
   "dependencies": {"@capacitor/core": "^6", "@capacitor/android": "^6"},
-  "devDependencies": {"@capacitor/cli": "^6}
+  "devDependencies": {"@capacitor/cli": "^6"}
 }
